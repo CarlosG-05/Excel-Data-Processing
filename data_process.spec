@@ -36,3 +36,9 @@ exe = EXE(
     codesign_identity=None,
     entitlements_file=None,
 )
+app = BUNDLE(
+    exe,
+    name='data_process.app',
+    icon=None,
+    bundle_identifier=None,
+)
